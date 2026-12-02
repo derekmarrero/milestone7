@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - La Roja | Spanish National Team</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <a href="index.html" class="badge-link" aria-label="Home">
+                <img src="escudo3.png" alt="Spanish national team badge" class="badge-img">
+            </a>
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="calendar.html">CALENDAR</a>
+                <a href="shop.html" class="active-link">SHOP</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main subpage-main">
+        <section class="subpage-header">
+            <h1>OFFICIAL JERSEYS &amp; GEAR</h1>
+            <p class="lead-text">Browse matchday shirts and training items designed for supporters of La Roja.</p>
+        </section>
+
+        <section class="info-box">
+            <h2>NATIONAL TEAM JERSEYS</h2>
+            <p>Our supporter lineup highlights classic red home jerseys, training tops, and matchday essentials built for comfort whether you are at the stadium, watching with friends, or playing casual football.</p>
+
+            <div class="shop-grid">
+                <article class="jersey-card">
+                    <img src="seleccion2.jpg" alt="Home red national team jersey" class="card-img">
+                    <h3>Home Jersey 2026</h3>
+                    <p>Classic crimson design with lightweight breathable fabric for matchdays.</p>
+                    <p class="jersey-price">$95</p>
+                    <button type="button" class="btn-simple" onclick="addJersey('Home Jersey 2026', 95)">Add to Cart</button>
+                </article>
+                <article class="jersey-card">
+                    <img src="seleccion5.jpg" alt="Away and squad edition jersey" class="card-img">
+                    <h3>Squad Edition Shirt</h3>
+                    <p>Clean athletic cut inspired by official international travel and warmups.</p>
+                    <p class="jersey-price">$85</p>
+                    <button type="button" class="btn-simple" onclick="addJersey('Squad Edition Shirt', 85)">Add to Cart</button>
+                </article>
+                <article class="jersey-card">
+                    <img src="seleccion6movil.jpg" alt="Training shirt for practice sessions" class="card-img">
+                    <h3>Training Jersey</h3>
+                    <p>Flexible training top made for warmups, outdoor runs, and everyday wear.</p>
+                    <p class="jersey-price">$65</p>
+                    <button type="button" class="btn-simple" onclick="addJersey('Training Jersey', 65)">Add to Cart</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="info-box">
+            <h3>CART SUMMARY</h3>
+            <p id="cartStatus">Your cart is currently empty.</p>
+            <ul id="cartItems" class="clean-list"></ul>
+            <p id="cartTotal" class="jersey-price">Total: $0</p>
+            <button type="button" class="btn-simple" onclick="clearCart()">Clear Cart</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 - Derek Marrero | SE1400 Final Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

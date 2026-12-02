@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - La Roja | Spanish National Team</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <a href="index.html" class="badge-link" aria-label="Home">
+                <img src="escudo3.png" alt="Spanish national team badge" class="badge-img">
+            </a>
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="calendar.html">CALENDAR</a>
+                <a href="shop.html">SHOP</a>
+                <a href="contact.html" class="active-link">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main subpage-main">
+        <section class="subpage-header">
+            <h1>CONTACT US</h1>
+            <p class="lead-text">Send a message regarding supporter questions, merchandise orders, or general team information.</p>
+        </section>
+
+        <section class="feature-panel">
+            <div class="feature-text">
+                <h2>SUPPORTER ASSISTANCE</h2>
+                <p>We welcome messages from supporters looking for information about upcoming fixtures, official fan gear, or general questions about the national team.</p>
+                <p>Complete the form below with your name, email address, topic, and message. Our support team reviews inquiries during weekday office hours and responds as soon as possible.</p>
+
+                <form class="contact-form" onsubmit="return handleContact(event)">
+                    <label for="userName">Name</label>
+                    <input type="text" id="userName" required placeholder="Your name">
+
+                    <label for="userEmail">Email</label>
+                    <input type="email" id="userEmail" required placeholder="you@example.com">
+
+                    <label for="userTopic">Topic</label>
+                    <select id="userTopic">
+                        <option value="Jerseys and Shop">Jerseys and Shop</option>
+                        <option value="Match Calendar">Match Calendar</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                    </select>
+
+                    <label for="userMessage">Message</label>
+                    <textarea id="userMessage" rows="4" required placeholder="Write your message"></textarea>
+
+                    <button type="submit" class="btn-simple">Send Message</button>
+                </form>
+
+                <p id="contactResult" class="lead-text"></p>
+            </div>
+            <div class="feature-media">
+                <img src="seleccion3.jpg" alt="Spanish national team training together" class="feature-img">
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 - Derek Marrero | SE1400 Final Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
