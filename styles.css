@@ -498,7 +498,8 @@ body {
 }
 
 .main-nav a:hover,
-.badge-link:hover {
+.badge-link:hover,
+.hero-img:hover {
     cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10' fill='white' stroke='black' stroke-width='2'/><polygon points='12,5.5 16.5,9.5 14.8,15.5 9.2,15.5 7.5,9.5' fill='black'/></svg>") 12 12, pointer;
 }
 
