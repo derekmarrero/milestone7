@@ -159,19 +159,49 @@ body {
 }
 
 @media (max-width: 768px) {
-    .top-bar-inner,
-    .feature-panel,
-    .highlights-row {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .main-nav {
-        gap: 14px;
+    body {
+        grid-template-columns: 100%;
     }
 
     .page-main {
         grid-column: 1 / -1;
-        padding: 24px 16px;
+        padding: 20px 14px;
+    }
+
+    .top-bar-inner {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero-banner,
+    .hero-img {
+        height: 260px;
+        max-height: 260px;
+        object-position: center 20%;
+    }
+
+    .feature-panel,
+    .highlights-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .feature-img {
+        height: auto;
+        aspect-ratio: 16 / 10;
+        object-position: center top;
+    }
+
+    .card-img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-position: center top;
     }
 }
