@@ -429,6 +429,10 @@ body {
     gap: 16px;
 }
 
+.players-grid-extra {
+    margin-top: 16px;
+}
+
 .player-card {
     position: relative;
     aspect-ratio: 1 / 1;
