@@ -478,6 +478,8 @@ body {
 }
 
 .btn-player-shop {
+    margin-top: 4px;
+    align-self: flex-start;
     background-color: #ffffff;
     color: #111111;
     text-decoration: none;
@@ -493,6 +495,11 @@ body {
     background-color: #c8102e;
     color: #ffffff;
     border-color: #c8102e;
+}
+
+.main-nav a:hover,
+.badge-link:hover {
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10' fill='white' stroke='black' stroke-width='2'/><polygon points='12,7 15,10 14,14 10,14 9,10' fill='black'/></svg>") 12 12, pointer;
 }
 
 @media (max-width: 992px) {
