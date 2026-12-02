@@ -81,9 +81,11 @@ body {
 
 .red-divider {
     grid-column: 1 / -1;
-    height: 14px;
+    height: 16px;
+    min-height: 16px;
     background-color: #c8102e;
     width: 100%;
+    display: block;
 }
 
 .page-main {
